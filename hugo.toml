@@ -1,0 +1,33 @@
+baseURL = "https://errorless-worksheets.netlify.app/"
+languageCode = "en-us"
+title = "Errorless Worksheet Generator"
+
+[params]
+description = "Generate customizable errorless learning worksheets for special education in seconds"
+author = "Tanoli's Worksheets"
+
+[menu]
+  [[menu.main]]
+  name = "Home"
+  url = "/"
+  weight = 1
+  
+  [[menu.main]]
+  name = "Generator"
+  url = "/generator/"
+  weight = 2
+  
+  [[menu.main]]
+  name = "Examples"
+  url = "/examples/"
+  weight = 3
+  
+  [[menu.main]]
+  name = "Pricing"
+  url = "/pricing/"
+  weight = 4
+  
+  [[menu.main]]
+  name = "Blog"
+  url = "/blog/"
+  weight = 5

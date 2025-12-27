@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ .Title }} - {{ .Site.Title }}</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        <h1>{{ .Site.Title }}</h1>
+        <p>Instant worksheets for special education teachers</p>
+    </header>
+    
+    <nav>
+        <a href="/">Home</a> | 
+        <a href="/generator/">Generator</a> | 
+        <a href="/examples/">Examples</a> | 
+        <a href="/pricing/">Pricing</a> | 
+        <a href="/blog/">Blog</a>
+    </nav>
+    
+    <main>
+        {{ block "main" . }}{{ end }}
+    </main>
+    
+    <footer>
+        <p>&copy; 2024 Errorless Worksheet Generator | Special Education Tools</p>
+    </footer>
+</body>
+</html>
